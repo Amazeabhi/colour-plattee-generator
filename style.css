@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  background: #f0f0f0;
+}
+
+.palette-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.color-box {
+  width: 120px;
+  height: 150px;
+  margin: 0 10px;
+  border-radius: 10px;
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  color: white;
+}
+
+.color {
+  flex: 1;
+  border-radius: 10px 10px 0 0;
+}
+
+.info {
+  padding: 8px;
+  background-color: rgba(0,0,0,0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lock-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.locked {
+  color: gold;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#savedPalettes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.saved-palette {
+  display: flex;
+  margin: 10px;
+}
+.saved-color {
+  width: 50px;
+  height: 50px;
+}
